@@ -39,10 +39,6 @@ Ask your agent to write, review, or trim a skill:
 | "Prefer 1K assets; use 2K when it will be seen close-up; only take 4K if the user asks." | "Prefer 1K/2K texture versions." |
 | "Remember to verify the output before finishing." | "Output lands in `dist/manifest.json`; timestamps are UTC." |
 
-<p align="center">
-  <img src="assets/less-is-more.webp" alt="A crumpled ball of paper next to a clean card" width="100%">
-</p>
-
 ## Install
 
 ```bash
