@@ -1,5 +1,12 @@
 # ASAI
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
+  <a href="https://code.claude.com/docs/en/skills"><img src="https://img.shields.io/badge/Claude-Skill-D97757" alt="Claude Skill"></a>
+  <img src="https://img.shields.io/badge/dependencies-none-brightgreen" alt="dependencies: none">
+  <img src="https://img.shields.io/badge/status-active-blue" alt="status: active">
+</p>
+
 **AI skills as intended. A skill for writing skills.**
 
 ASAI teaches an agent how to write a good `SKILL.md`. Keep the facts. Cut the fluff. Do not babysit the model.
@@ -7,15 +14,6 @@ ASAI teaches an agent how to write a good `SKILL.md`. Keep the facts. Cut the fl
 It is short on purpose. The skills it writes are short too.
 
 Works with **Claude Code**, **Codex**, **OpenCode**, and **Antigravity**.
-
-## The idea
-
-- The model is smart. It already knows how to use tools.
-- Keep what it cannot know: real commands, paths, names, values, gates, quirks.
-- Cut what it does anyway: how to look, how to verify, what to do first.
-- Show the way with a line of flow. Skip the choreography.
-- State a limit once, as a fact. Not as a rule of conduct.
-- If a line would make a smart reader roll their eyes, delete it.
 
 ## Install
 
