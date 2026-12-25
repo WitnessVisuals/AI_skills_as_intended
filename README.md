@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="ASAI" width="100%">
+  <img src="assets/banner.webp" alt="ASAI" width="100%">
 </p>
 
 <p align="center">
@@ -21,6 +21,10 @@
   Keep the facts. Cut the fluff. Do not babysit the model.
 </p>
 
+<p align="center">
+  <img src="assets/before-after.webp" alt="Before and after: bloated notes cut down to a clean skill" width="100%">
+</p>
+
 ## Use it
 
 Ask your agent to write, review, or trim a skill:
@@ -29,12 +33,15 @@ Ask your agent to write, review, or trim a skill:
 >
 > Review this SKILL.md and cut the fat.
 
-Before and after:
-
-| Before | After |
-| --- | --- |
+| Cut | Keep |
+| :---: | :---: |
+| <img src="assets/cut.webp" alt="Scissors cutting a thick stack of printed pages" width="400"> | <img src="assets/after.webp" alt="A clean card with black bars, a blue bar, and a check badge" width="400"> |
 | "Prefer 1K assets; use 2K when it will be seen close-up; only take 4K if the user asks." | "Prefer 1K/2K texture versions." |
 | "Remember to verify the output before finishing." | "Output lands in `dist/manifest.json`; timestamps are UTC." |
+
+<p align="center">
+  <img src="assets/less-is-more.webp" alt="A crumpled ball of paper next to a clean card" width="100%">
+</p>
 
 ## Install
 
@@ -68,3 +75,7 @@ Codex 0.176+ hides skill descriptions from its skill list by default. Invoke wit
 ASAI © 2026 Witness Visuals. Licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0).
 
 Free to reuse with credit: give appropriate credit to **Witness Visuals / AI_skills_as_intended**, link the license, and indicate if changes were made.
+
+<p align="center">
+  <img src="assets/pattern.webp" alt="" width="100%">
+</p>
