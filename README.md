@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <a href="asai/SKILL.md"><img src="https://img.shields.io/badge/Agent-Skill-D97757" alt="Agent Skill"></a>
+  <a href="asai/SKILL.md"><img src="https://img.shields.io/badge/Agent-Skill-3B82F6" alt="Agent Skill"></a>
 </p>
 
 <p align="center">
