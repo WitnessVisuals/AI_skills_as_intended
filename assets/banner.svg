@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="ASAI">
+  <rect x="1" y="1" width="1198" height="238" fill="#F5F0E6" stroke="#1C1712" stroke-width="2"/>
+
+  <!-- prompt -->
+  <text x="56" y="152" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="64" font-weight="700" fill="#D97757">$</text>
+  <text x="112" y="152" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="112" font-weight="700" letter-spacing="-2" fill="#17130E">asai</text>
+  <rect x="366" y="62" width="18" height="94" fill="#D97757"/>
+
+  <!-- editing card -->
+  <rect x="770" y="46" width="374" height="148" fill="#FFFFFF" stroke="#1C1712" stroke-width="2.5"/>
+  <text x="790" y="72" font-family="'Cascadia Mono','JetBrains Mono',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#17130E">SKILL.md</text>
+  <rect x="1114" y="58" width="12" height="12" fill="#D97757"/>
+  <line x1="790" y1="84" x2="1124" y2="84" stroke="#17130E" stroke-opacity="0.18" stroke-width="1.5"/>
+  <rect x="790" y="98" width="150" height="10" fill="#17130E"/>
+  <rect x="790" y="120" width="300" height="7" fill="#C4B9A6"/>
+  <rect x="790" y="134" width="268" height="7" fill="#C4B9A6"/>
+  <rect x="790" y="148" width="290" height="7" fill="#C4B9A6"/>
+  <rect x="790" y="162" width="150" height="7" fill="#C4B9A6"/>
+  <line x1="780" y1="172" x2="1128" y2="104" stroke="#D97757" stroke-width="6"/>
+</svg>

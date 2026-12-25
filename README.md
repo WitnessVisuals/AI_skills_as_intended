@@ -1,4 +1,6 @@
-# ASAI
+<p align="center">
+  <img src="assets/banner.svg" alt="ASAI" width="100%">
+</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
@@ -12,13 +14,12 @@
   <a href="https://antigravity.google"><img src="https://img.shields.io/badge/Antigravity-4285F4?logo=google&logoColor=white" alt="Antigravity"></a>
 </p>
 
-**AI skills as intended. A skill for writing skills.**
+<h3 align="center">Write skills that respect the reader.</h3>
 
-ASAI teaches an agent how to write a good `SKILL.md`. Keep the facts. Cut the fluff. Do not babysit the model.
-
-It is short on purpose. The skills it writes are short too.
-
-Works with **Claude Code**, **Codex**, **OpenCode**, and **Antigravity**.
+<p align="center">
+  ASAI is an agent skill for writing <code>SKILL.md</code> files.<br>
+  Keep the facts. Cut the fluff. Do not babysit the model.
+</p>
 
 ## Use it
 
@@ -27,6 +28,13 @@ Ask your agent to write, review, or trim a skill:
 > Turn my deploy notes into a skill.
 >
 > Review this SKILL.md and cut the fat.
+
+Before and after:
+
+| Before | After |
+| --- | --- |
+| "Prefer 1K assets; use 2K when it will be seen close-up; only take 4K if the user asks." | "Prefer 1K/2K texture versions." |
+| "Remember to verify the output before finishing." | "Output lands in `dist/manifest.json`; timestamps are UTC." |
 
 ## Install
 
