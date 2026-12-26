@@ -33,20 +33,16 @@ Ask your agent to write, review, or trim a skill:
 >
 > Review this SKILL.md and cut the fat.
 
-| Before | Cut | After |
-| :---: | :---: | :---: |
-| <img src="assets/before.webp" alt="A thick stack of printed pages on a dark card" width="268"> | <img src="assets/cut.webp" alt="Scissors cutting through the stack" width="268"> | <img src="assets/after.webp" alt="A clean card with black bars, a blue bar, and a check badge" width="268"> |
-
-| Cut | Keep |
-| --- | --- |
-| "Prefer 1K assets; use 2K when it will be seen close-up; only take 4K if the user asks." | "Prefer 1K/2K texture versions." |
-| "Remember to verify the output before finishing." | "Output lands in `dist/manifest.json`; timestamps are UTC." |
-
 ### Bloat → Cut → Tidy → Check
 
 <p align="center">
   <img src="assets/four-cards.webp" alt="Bloat, cut, tidy, check" width="100%">
 </p>
+
+| Cut | Keep |
+| --- | --- |
+| "Prefer 1K assets; use 2K when it will be seen close-up; only take 4K if the user asks." | "Prefer 1K/2K texture versions." |
+| "Remember to verify the output before finishing." | "Output lands in `dist/manifest.json`; timestamps are UTC." |
 
 ## Install
 
